@@ -26,6 +26,6 @@ exome?
 GWAS
 
 Status:
-variant-calling
+Bioinformatics for applied biosciences UCL coursework, analysing patients sequences (variants, protein level, identifying the sequence and protein, clinical relevance, how conserved is it between species, paralogues, anything else I can think of). - Work in progress
 
 Note: This is a self-taught series so feel free to send me any advice or recommendation :)
